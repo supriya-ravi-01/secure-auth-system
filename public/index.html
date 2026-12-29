@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secure Auth</title><link rel="stylesheet" href="style.css"></head>
+<body><main><section id="login" hidden><h1>Log in</h1>
+<form data-api="login"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Log in</button></form><nav><a href="#register">Create account</a><a href="#forgot">Forgot password?</a></nav></section><section id="register" hidden><h1>Create account</h1>
+<form data-api="register"><label>Name<input name="name" type="text" required></label><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Send OTP</button></form><nav><a href="#login">Log in instead</a></nav></section><section id="verify" hidden><h1>Verify email</h1>
+<form data-api="verify"><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><label>6-digit OTP<input name="otp" type="text" required></label><button>Verify email</button></form><nav><a href="#login">Back to login</a></nav></section><section id="forgot" hidden><h1>Forgot password</h1>
+<form data-api="forgot"><label>Email<input name="email" type="email" required></label><button>Send OTP</button></form><nav><a href="#login">Back to login</a></nav></section><section id="reset" hidden><h1>Reset password</h1>
+<form data-api="reset"><label>Email<input name="email" type="email" required></label><label>6-digit OTP<input name="otp" type="text" required></label><label>New password<input name="password" type="password" required></label><button>Change password</button></form><nav><a href="#login">Back to login</a></nav></section><p id="msg" role="status"></p></main><script src="app.js"></script></body></html>
